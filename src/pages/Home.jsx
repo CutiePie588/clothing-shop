@@ -1,6 +1,6 @@
 import React from "react";
 import Hero from "../components/Hero";
-import Shop_by_category from "../components/shop_by_category";
+import Shop_by_category from "../components/Shop_by_category";
 import Feautered from "../components/Feautered";
 import Hero2 from "../components/Hero2";
 
