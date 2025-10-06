@@ -75,7 +75,7 @@ const Navbar = () => {
           {links.map((link, index) => (
             <li
               key={index}
-              className="lg:text-[20px] text-2xl font-poppins text-black"
+              className="lg:text-[16px] text-2xl font-poppins text-black"
               onClick={() => {
                 closeMenu();
                 if (link.title === "Logout") {

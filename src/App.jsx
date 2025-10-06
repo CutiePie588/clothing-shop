@@ -3,7 +3,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Home from "./pages/Home";
-import Womens_collection from "./pages/Womens_collection";
+import SingleProduct from "./pages/SingleProduct";
 
 const App = () => {
   return (
@@ -12,7 +12,7 @@ const App = () => {
         <Navbar />
         <Routes>
           <Route path="/" element={<Home/>} />
-          <Route path="/womens" element={<Womens_collection/>} />
+          <Route path="/product/:id" element={<SingleProduct/>} />
         </Routes>
         <Footer />
       </Router>
